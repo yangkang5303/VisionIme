@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+
+# Runtime artifacts
+*.wav
+visionime.log
+models/*.onnx
+models/*.pt
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Local config with user-specific settings
+/config.json
